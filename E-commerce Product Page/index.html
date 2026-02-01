@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Product Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Simple E-commerce Store 🛒</h1>
+
+<div class="products">
+    <div class="product">
+        <h3>Wireless Headphones</h3>
+        <p>₹2000</p>
+        <button onclick="addToCart(2000)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <h3>Smart Watch</h3>
+        <p>₹3000</p>
+        <button onclick="addToCart(3000)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <h3>Bluetooth Speaker</h3>
+        <p>₹1500</p>
+        <button onclick="addToCart(1500)">Add to Cart</button>
+    </div>
+</div>
+
+<div class="cart">
+    <p>Total Items: <span id="items">0</span></p>
+    <p>Total Price: ₹<span id="total">0</span></p>
+    <button onclick="checkout()">Checkout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
